@@ -1,0 +1,30 @@
+#Primary {
+    background-color: #0d6efd;
+}
+#Secondary {
+    background-color: #6c757d;
+}
+#Success {
+    background-color: #198754;
+}
+#Warning {
+    background-color: #ffc107;
+    color: black;
+}
+#Danger {
+    background-color: #dc3545;
+}
+#Info {
+    background-color: #0dcaf0;
+    color: black;
+}
+#Light {
+    background-color: #f8f9fa;
+    color: black;
+}
+#Dark {
+    background-color: #323234;
+}
+#link {
+    text-decoration: underline;
+}
